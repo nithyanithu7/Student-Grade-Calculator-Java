@@ -31,14 +31,13 @@ StudentGradeCalculator/
 ├── StudentGradeCalculator.java
 └── README.md
 ## ▶️ How to Run the Program
-1. Open **Command Prompt**
-2. Navigate to the project folder:
-   ```bat
-   cd StudentGradeCalculator
-   Compile the program:
-javac StudentGradeCalculator.java
+
+write the code:
+   
+Compile the program:
+
 Run the program:
-java StudentGradeCalculator
+
 
 🧪 Sample Output
 
